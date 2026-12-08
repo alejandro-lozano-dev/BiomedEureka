@@ -482,12 +482,26 @@ section[id],#top{scroll-margin-top:58px}
 html,body{overflow:hidden;background:transparent}
 body{padding:0}
 .tfig-wrap{margin:0!important}
+#e-c38,#t-c39,#s-c40,#i-c41,#i-c42,#i-c43,#i-c44,#i-c45,#e-c46,#e-hit1,#t-hit2,#s-hit3,#s-hit4,#t-hit5,#s-hit6,#t-hit7,#e-hit8,#s-hit9,#t-hit10,#s-hit11,#t-hit12,#t-hit13,#t-hit15,#s-hit16,#t-hit17,#t-hit18,#s-lv2,#s-lv3,#s-lv4,#s-lv5,#t-lv6,#s-lv7,#t-lv8,#s-lv9,#t-lv10{display:none!important}
+.tfig .rb-think circle{fill:#1E40AF;opacity:0}
+.tfig .rb.thinking .rb-think circle{animation:rbthink 1s ease-in-out infinite}
+.tfig .rb.thinking .rb-think circle:nth-child(2){animation-delay:.18s}
+.tfig .rb.thinking .rb-think circle:nth-child(3){animation-delay:.36s}
+@keyframes rbthink{0%,100%{opacity:.35;transform:translateY(0)}50%{opacity:1;transform:translateY(-4px)}}
+.tfig .rb-eye{transition:transform .3s ease}
+.tfig .rb.thinking .rb-eye{transform:translate(5px,-4px)}
+.tfig .rb-frown{opacity:0;transition:opacity .35s ease}
+.tfig .rb.sad .rb-frown{opacity:1}
+.tfig .rb.sad .rb-flat,.tfig .rb.thinking .rb-flat{opacity:1}
+.tfig .rb.sad .rb-flat{opacity:0}
+.tfig .rb.sad .rb-eye{transform:translateY(3px) scaleY(.7);transform-box:fill-box;transform-origin:center}
+.tfig{min-width:0!important;max-width:860px;margin:0 auto}
 </style>
 </head>
 <body>
-<div class="tfig-wrap tfx"><svg class="tfig" viewBox="4 4 1458 322" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BiomedEureka overview: an LLM interacts with an environment of about 36,500 cancer patients across 1,000+ clinics, proposes hypotheses tested by survival analysis, and hazard-ratio rewards update it with reinforcement learning. 82% of supported associations have no prior report. Cohort hit rate on unseen cohorts: 36% prognostic and 14% predictive for BiomedEureka, versus 7% and 0% for GPT-6.2 Astra.">
+<div class="tfig-wrap tfx"><svg class="tfig" viewBox="4 4 1034 322" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BiomedEureka overview: an LLM interacts with an environment of about 36,500 cancer patients across 1,000+ clinics, proposes hypotheses tested by survival analysis, and hazard-ratio rewards update it with reinforcement learning.">
 <defs><filter id="tsh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="2" dy="3" stdDeviation="2" flood-color="#0f172a" flood-opacity=".16"/></filter></defs>
-<g id="s-c2"><rect x="10.0" y="10.0" width="1444.0" height="310.0" rx="8.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#tsh)"/></g>
+<g id="s-c2"><rect x="10.0" y="10.0" width="1020.0" height="310.0" rx="8.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5" filter="url(#tsh)"/></g>
 <text id="t-c3" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="27.0" fill="#1E40AF" font-weight="700" text-anchor="start"><tspan x="28.0" y="51.7">BiomedEureka</tspan></text>
 <g id="s-c4"><rect x="30.0" y="72.0" width="150.0" height="192.0" rx="9.0" fill="#F5F9FF" stroke="#3B82F6" stroke-width="2.5" filter="url(#tsh)"/></g>
 <g id="i-c5"><svg x="59" y="86" width="92" height="103" viewBox="0 0 120 134" preserveAspectRatio="none" overflow="visible" class="rb">
@@ -496,11 +510,12 @@ body{padding:0}
 <rect x="7" y="80" width="12" height="26" rx="4" fill="#1E40AF"/><rect x="101" y="80" width="12" height="26" rx="4" fill="#1E40AF"/>
 <rect x="17" y="58" width="86" height="70" rx="18" fill="#FFFFFF" stroke="#1E40AF" stroke-width="5"/><rect x="29" y="70" width="62" height="46" rx="10" fill="#3B82F6"/>
 <rect x="43" y="82" width="9" height="12" rx="3" fill="#FFFFFF" class="rb-eye"/><rect x="68" y="82" width="9" height="12" rx="3" fill="#FFFFFF" class="rb-eye rb-wink"/>
-<rect x="49" y="102" width="22" height="5" rx="2.5" fill="#FFFFFF" class="rb-flat"/><path d="M50 101.5Q60 109 70 101.5" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" class="rb-smile"/>
+<rect x="49" y="102" width="22" height="5" rx="2.5" fill="#FFFFFF" class="rb-flat"/><path d="M50 101.5Q60 109 70 101.5" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" class="rb-smile"/><path d="M50 107Q60 99.5 70 107" fill="none" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" class="rb-frown"/>
+<g class="rb-think"><circle cx="100" cy="46" r="4"/><circle cx="111" cy="36" r="5"/><circle cx="124" cy="24" r="6.5"/></g>
 </svg></g>
 <text id="t-c6" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="23.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="105.0" y="220.3">LLM</tspan></text>
-<g id="e-c7" class="tf-edge"><path d="M180.0 157.0 L209.2 157.0" fill="none" stroke="#3B82F6" stroke-width="4.0" stroke-linejoin="round"/><path d="M222.0 157.0 L217.7 159.7 Q209.2 165.0 209.2 155.0 L209.2 149.0" fill="#3B82F6"/></g>
-<text id="t-c8" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="17.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="370.0" y="40.8">Interactive real-world</tspan><tspan x="370.0" y="61.2">environment</tspan></text>
+<g id="e-c7" class="tf-edge"><path d="M186 157 L262 157" fill="none" stroke="#3B82F6" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M274 157 L260 149 L260 165 Z" fill="#3B82F6" stroke="#3B82F6" stroke-width="1.5" stroke-linejoin="round"/></g>
+<g transform="translate(50,0)"><text id="t-c8" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="17.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="370.0" y="40.8">Interactive real-world</tspan><tspan x="370.0" y="61.2">environment</tspan></text>
 <g id="s-c9"><rect x="225.0" y="72.0" width="290.0" height="192.0" rx="9.0" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.5" filter="url(#tsh)"/></g>
 <image id="i-c10" href="assets/teaser/c10.svg" x="240.0" y="82.0" width="30.0" height="30.0" preserveAspectRatio="none"/>
 <image id="i-c11" href="assets/teaser/c11.svg" x="273.5" y="82.0" width="30.0" height="30.0" preserveAspectRatio="none"/>
@@ -511,9 +526,9 @@ body{padding:0}
 <image id="i-c16" href="assets/teaser/c16.svg" x="441.0" y="82.0" width="30.0" height="30.0" preserveAspectRatio="none"/>
 <image id="i-c17" href="assets/teaser/c17.svg" x="474.5" y="82.0" width="30.0" height="30.0" preserveAspectRatio="none"/>
 <image id="i-c18" href="assets/teaser/c18.svg" x="247.0" y="118.0" width="246.0" height="88.75294117647059" preserveAspectRatio="none"/>
-<text id="t-c19" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="16.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="370.0" y="228.2">~36,500 cancer patients</tspan><tspan x="370.0" y="247.4">1,000+ clinics</tspan></text>
-<g id="e-c20" class="tf-edge"><path d="M515.0 157.0 L544.2 157.0" fill="none" stroke="#3B82F6" stroke-width="4.0" stroke-linejoin="round"/><path d="M557.0 157.0 L552.7 159.7 Q544.2 165.0 544.2 155.0 L544.2 149.0" fill="#3B82F6"/></g>
-<text id="t-c21" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="17.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="735.0" y="40.8">Real-world patient outcomes</tspan><tspan x="735.0" y="61.2">as verifiable rewards</tspan></text>
+<text id="t-c19" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="16.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="370.0" y="228.2">~36,500 cancer patients</tspan><tspan x="370.0" y="247.4">1,000+ clinics</tspan></text></g>
+<g id="e-c20" class="tf-edge"><path d="M571 157 L647 157" fill="none" stroke="#3B82F6" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M659 157 L645 149 L645 165 Z" fill="#3B82F6" stroke="#3B82F6" stroke-width="1.5" stroke-linejoin="round"/></g>
+<g transform="translate(100,0)"><text id="t-c21" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="17.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="735.0" y="40.8">Real-world patient outcomes</tspan><tspan x="735.0" y="61.2">as verifiable rewards</tspan></text>
 <g id="s-c22"><rect x="560.0" y="72.0" width="350.0" height="192.0" rx="9.0" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.5" filter="url(#tsh)"/></g>
 <text id="t-c23" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="15.0" fill="#92400E" font-weight="700" text-anchor="middle"><tspan x="616.0" y="97.4">Hypotheses</tspan></text>
 <text id="t-c24" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="15.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="740.0" y="97.4">Survival analysis</tspan></text>
@@ -527,9 +542,9 @@ body{padding:0}
 <g id="s-c32"><ellipse cx="616.0" cy="156.0" rx="14.0" ry="14.0" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2.5"/><text id="t-c32" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="18.0" fill="#94A3B8" font-weight="700" text-anchor="middle"><tspan x="616.0" y="162.5">?</tspan></text></g>
 <image id="i-c33" href="assets/teaser/c33.svg" x="851.0" y="143.0" width="26.0" height="26.0" preserveAspectRatio="none"/>
 <g id="s-c34"><ellipse cx="616.0" cy="190.0" rx="14.0" ry="14.0" fill="#F59E0B" stroke="none" stroke-width="1"/><text id="t-c34" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="18.0" fill="#FFFFFF" font-weight="700" text-anchor="middle"><tspan x="616.0" y="196.5">?</tspan></text></g>
-<image id="i-c35" href="assets/teaser/c35.svg" x="850.0" y="176.0" width="28.0" height="28.0" preserveAspectRatio="none"/>
-<g id="e-c36" class="tf-edge"><path d="M735.0 264.0 L735.0 281.0 Q735.0 291.0 725.0 291.0 L115.0 291.0 Q105.0 291.0 105.0 281.0 L105.0 276.8" fill="none" stroke="#3B82F6" stroke-width="4.0" stroke-linejoin="round"/><path d="M105.0 264.0 L107.7 268.3 Q113.0 276.8 103.0 276.8 L97.0 276.8" fill="#3B82F6"/></g>
-<text id="t-c37" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="17.0" fill="#3B82F6" font-weight="700" text-anchor="middle"><tspan x="405.0" y="312.1">Reward updates the LLM (RL)</tspan></text>
+<image id="i-c35" href="assets/teaser/c35.svg" x="850.0" y="176.0" width="28.0" height="28.0" preserveAspectRatio="none"/></g>
+<g id="e-c36" class="tf-edge"><path d="M835 266 L835 281 Q835 291 825 291 L115 291 Q105 291 105 281 L105 279" fill="none" stroke="#3B82F6" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M105 267 L97 281 L113 281 Z" fill="#3B82F6" stroke="#3B82F6" stroke-width="1.5" stroke-linejoin="round"/></g>
+<text id="t-c37" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="17.0" fill="#3B82F6" font-weight="700" text-anchor="middle"><tspan x="470" y="312.1">Reward updates the LLM (RL)</tspan></text>
 <g id="e-c38" class="tf-edge"><path d="M941.0 28.0 L941.0 302.0" fill="none" stroke="#BFDBFE" stroke-width="2.5" stroke-dasharray="8 6"/></g>
 <text id="t-c39" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="17.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="1068.0" y="61.2">Literature validation</tspan></text>
 <g id="s-c40"><rect x="966.0" y="72.0" width="204.0" height="192.0" rx="9.0" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.5" filter="url(#tsh)"/></g>
@@ -556,7 +571,7 @@ body{padding:0}
 <g id="s-hit16"><rect x="1371.0" y="176.4" width="34.0" height="33.6" rx="2.0" fill="#3B82F6" stroke="none" stroke-width="1"/></g>
 <text id="t-hit17" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="13.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="1388.0" y="170.6">14%</tspan></text>
 <text id="t-hit18" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="15.0" fill="#1E40AF" font-weight="700" text-anchor="middle"><tspan x="1368.0" y="230.4">Predictive</tspan></text>
-<text id="t-lv1" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="13.0" fill="#64748B" font-weight="400" text-anchor="middle"><tspan x="735.0" y="253.7">Hazard ratio</tspan></text>
+<g transform="translate(100,0)"><text id="t-lv1" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="13.0" fill="#64748B" font-weight="400" text-anchor="middle"><tspan x="735.0" y="253.7">Hazard ratio</tspan></text></g>
 <g id="s-lv2"><rect x="982.0" y="181.0" width="141.5" height="11.0" rx="0" fill="#3B82F6" stroke="#FFFFFF" stroke-width="1"/></g>
 <g id="s-lv3"><rect x="1123.5" y="181.0" width="14.5" height="11.0" rx="0" fill="#475569" stroke="#FFFFFF" stroke-width="1"/></g>
 <g id="s-lv4"><rect x="1137.9" y="181.0" width="16.1" height="11.0" rx="0" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1"/></g>
@@ -566,7 +581,7 @@ body{padding:0}
 <text id="t-lv8" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="12.0" fill="#334155" font-weight="400" text-anchor="start"><tspan x="999.0" y="226.8"><tspan font-weight="700">8%</tspan> rediscovery</tspan></text>
 <g id="s-lv9"><rect x="984.0" y="234.0" width="9.0" height="9.0" rx="1.5" fill="#F59E0B" stroke="none" stroke-width="1"/></g>
 <text id="t-lv10" font-family="Helvetica, Arial, 'Helvetica Neue', sans-serif" font-size="12.0" fill="#64748B" font-weight="400" text-anchor="start"><tspan x="999.0" y="242.8"><tspan font-weight="700">9%</tspan> mixed or contradicted</tspan></text>
-<rect class="tf-hl" data-k="llm" x="27" y="69" width="156" height="198" rx="11"/><rect class="tf-hl" data-k="env" x="222" y="69" width="296" height="198" rx="11"/><rect class="tf-hl" data-k="rw" x="557" y="69" width="356" height="198" rx="11"/><rect class="tf-row" data-r="0" x="592" y="105" width="296" height="34" rx="8"/><rect class="tf-row" data-r="1" x="592" y="139" width="296" height="34" rx="8"/><rect class="tf-row" data-r="2" x="592" y="173" width="296" height="34" rx="8"/><circle class="tf-tok" r="8" cx="0" cy="0"/><text class="tf-toklab" text-anchor="middle" x="0" y="0"></text>
+<rect class="tf-hl" data-k="llm" x="27" y="69" width="156" height="198" rx="11"/><rect class="tf-hl" data-k="env" x="272" y="69" width="296" height="198" rx="11"/><rect class="tf-hl" data-k="rw" x="657" y="69" width="356" height="198" rx="11"/><rect class="tf-row" data-r="0" x="692" y="105" width="296" height="34" rx="8"/><rect class="tf-row" data-r="1" x="692" y="139" width="296" height="34" rx="8"/><rect class="tf-row" data-r="2" x="692" y="173" width="296" height="34" rx="8"/><circle class="tf-tok" r="8" cx="0" cy="0"/><text class="tf-toklab" text-anchor="middle" x="0" y="0"></text>
 </svg></div>
 <script>
 (function(){
@@ -595,21 +610,30 @@ body{padding:0}
     var tok=f.querySelector('.tf-tok'), lab=f.querySelector('.tf-toklab');
     function path(id){return f.querySelector('#'+id+' path');}
     var P={a:path('e-c7'),b:path('e-c20'),c:path('e-c36')};
+    var AR={}, rlLab=f.querySelector('#t-c37');
+    [['a','e-c7'],['b','e-c20'],['c','e-c36']].forEach(function(x){var g=f.querySelector('#'+x[1]),ln=g.querySelectorAll('path')[0],hd=g.querySelectorAll('path')[1],L=ln.getTotalLength();
+      ln.style.strokeDasharray=L+' '+L;hd.style.transition='opacity .25s ease';AR[x[0]]={ln:ln,hd:hd,L:L};});
+    rlLab.style.transition='opacity .35s ease';
+    function arrow(key,p,head){var a=AR[key];a.ln.style.strokeDashoffset=a.L*(1-p);a.hd.style.opacity=head?1:0;if(key==='c')rlLab.style.opacity=head?1:0;}
+    function resetArrows(){arrow('a',0,false);arrow('b',0,false);arrow('c',0,false);}
+    resetArrows();
     var steps=[
-      {k:'llm',d:1800},
+      {k:'llm',d:2200,think:true},
       {p:'a',d:1100,t:'hypothesis'},
       {k:'env',d:1800},
       {p:'b',d:1100,t:'observations'},
       {k:'rw',d:2300},
-      {p:'c',d:2700,t:'reward'}
+      {p:'c',d:2700,t:'reward'},
+      {k:'llm',d:2400}
     ];
     var i=0,t0=null,running=false,raf=null;
     var rows=[].slice.call(f.querySelectorAll('.tf-row')), pattern=[1,0,1,1,0,1,0], cyc=0, pos=true;
     function setHL(k){for(var x in hl)hl[x].classList.toggle('on',x===k);}
     var rb=f.querySelector('.rb'), ht=null;
-    function happy(){clearTimeout(ht);rb.classList.add('happy');rb.classList.remove('wink');void rb.getBoundingClientRect();
+    function happy(){clearTimeout(ht);rb.classList.remove('thinking','sad');rb.classList.add('happy');rb.classList.remove('wink');void rb.getBoundingClientRect();
       ht=setTimeout(function(){rb.classList.add('wink');ht=setTimeout(function(){rb.classList.remove('wink');},700);},350);}
-    function unhappy(){clearTimeout(ht);rb.classList.remove('happy','wink');}
+    function unhappy(){clearTimeout(ht);rb.classList.remove('happy','wink','thinking');rb.classList.add('sad');}
+    function think(){clearTimeout(ht);rb.classList.remove('happy','wink','sad');rb.classList.add('thinking');}
     function setRow(r){rows.forEach(function(el,j){el.classList.toggle('on',j===r);el.classList.toggle('pos',pos);el.classList.toggle('neg',!pos);});}
     function frame(ts){
       if(!running) return;
@@ -619,10 +643,13 @@ body{padding:0}
         var col=st.p==='c'?(pos?'pos':'neg'):'';
         [tok,lab].forEach(function(e){e.classList.toggle('pos',col==='pos');e.classList.toggle('neg',col==='neg');});
         if(st.p) lab.textContent=st.p==='c'?(pos?'+ positive reward':'− negative reward'):'';
-        lab.classList.toggle('on',st.p==='c');}
+        lab.classList.toggle('on',st.p==='c');
+        if(st.think){think();resetArrows();}
+        if(st.p==='a') rb.classList.remove('thinking');}
       var st=steps[i],k=Math.min(1,(ts-t0)/st.d);
       if(st.p){var pa=P[st.p],L=pa.getTotalLength(),e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2,pt=pa.getPointAtLength(e*L);
-        tok.setAttribute('cx',pt.x);tok.setAttribute('cy',pt.y);lab.setAttribute('x',pt.x);lab.setAttribute('y',pt.y-14);}
+        tok.setAttribute('cx',pt.x);tok.setAttribute('cy',pt.y);lab.setAttribute('x',pt.x);lab.setAttribute('y',pt.y-14);
+        arrow(st.p,e,k>=1);}
       if(k>=1){if(st.p==='c'){pos?happy():unhappy();}i=(i+1)%steps.length;t0=null;}
       raf=requestAnimationFrame(frame);
     }
