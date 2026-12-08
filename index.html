@@ -484,6 +484,9 @@ section[id],#top{scroll-margin-top:58px}
   .rw-eq{font-size:11px;padding:6px 4px}
 }
 @media (max-width:820px){.cv-card{align-content:start}.cv-card .cv-fig{order:-1;border-top:0;border-bottom:1px solid var(--line)}}
+.video-fig{max-width:900px;margin:14px auto 4px}
+.video-card{background:var(--fig);border:1px solid var(--line);border-radius:10px;padding:4px;box-shadow:var(--shadow)}
+.video-card video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:7px;background:#0b1020}
 </style>
 </head>
 <body>
@@ -628,6 +631,14 @@ section[id],#top{scroll-margin-top:58px}
   <div class="tldr">
     <p><b>TL;DR:</b> BiomedEureka transforms multimodal patient data into reinforcement learning environments, using survival analysis as verifiable rewards to guide LLMs through vast biomedical hypothesis spaces. Across 36,000+ patients, it discovers 2× more statistically supported associations than frontier models, 82% with no prior supporting evidence.</p>
   </div>
+  <figure class="video-fig">
+    <div class="video-card">
+      <video controls playsinline preload="metadata" poster="assets/video/poster.webp" aria-label="BiomedEureka video overview">
+        <source src="assets/video/biomedeureka.mp4" type="video/mp4">
+        Your browser does not support embedded video. <a href="assets/video/biomedeureka.mp4">Download the video</a>.
+      </video>
+    </div>
+  </figure>
 </div>
 <section id="abstract">
   <div class="wrap">
