@@ -24,13 +24,6 @@
   --mono:"JetBrains Mono",ui-monospace,monospace;
   color-scheme:light;
 }
-:root[data-theme="dark"]{
-  --bg:#0f1218; --surface:#161a22; --ink:#e8ebf0; --ink-2:#c3c9d3; --muted:#8a93a1;
-  --line:#262c37; --accent:#6ea0ff; --accent-ink:#a9c4ff; --accent-soft:#17213a;
-  --warm:#e3a06a; --warm-soft:#2a1f16; --good:#4ade80; --code:#1d222c;
-  --fig:#ffffff; --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
-  color-scheme:dark;
-}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:16.5px;line-height:1.55;overflow-x:hidden}
@@ -50,7 +43,6 @@ em{font-style:italic}
 .toc::-webkit-scrollbar{display:none}
 .toc a{color:var(--muted);text-decoration:none;white-space:nowrap}
 .toc a:hover,.toc a.on{color:var(--ink)}
-.theme{border:1px solid var(--line);background:var(--surface);color:var(--ink-2);border-radius:8px;width:34px;height:34px;cursor:pointer;flex:none;display:grid;place-items:center}
 
 header.hero{padding:16px 0 0;text-align:center}
 .kicker{font-family:var(--sans);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
@@ -142,8 +134,7 @@ footer{margin-top:18px;border-top:1px solid var(--line);padding:10px 0 14px;font
   .steps{grid-template-columns:repeat(2,1fr)}
   .cands,.lim,.split{grid-template-columns:1fr}
   .toc{display:none}
-  .theme{margin-left:auto}
-}
+  }
 @media (max-width:600px){
   body{font-size:16px}
   .wrap,.wide{padding:0 16px}
@@ -333,8 +324,6 @@ table.mini td:not(:first-child),table.mini th:not(:first-child){text-align:right
 .js .in .funnel div::before{width:calc(var(--w) * .6)}
 .funnel div:nth-child(2)::before{transition-delay:.15s}.funnel div:nth-child(3)::before{transition-delay:.3s}
 
-:root[data-theme="dark"] .cv-fig{background:var(--surface)}
-:root[data-theme="dark"] .cv-fig img{filter:invert(.91) hue-rotate(180deg) saturate(1.3)}
 .cv-card{transition:box-shadow .3s}
 @media (prefers-reduced-motion:reduce){.js .lc .strip .sd{opacity:1!important}*,*::before,*::after{animation:none!important;transition:none!important}.js .reveal,.js .pp,.js .forest .row,.js .waffle i,.js .tl .ev,.js .lc .pin,.js .hyp code,.js .hyp .res{opacity:1;transform:none}.js .lc .line{stroke-dashoffset:0}.js .stack i{width:var(--w)}.js .b{height:var(--h)}}
 
@@ -511,9 +500,6 @@ section[id],#top{scroll-margin-top:58px}
       <a href="#limits">Conclusion</a>
       <a href="blog.html">Blog</a>
     </div>
-    <button class="theme" id="theme" aria-label="Toggle dark mode">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-    </button>
   </div>
 </nav>
 
@@ -812,14 +798,6 @@ section[id],#top{scroll-margin-top:58px}
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
 <script>
 (function(){
-  var root=document.documentElement, btn=document.getElementById('theme');
-  try{var s=localStorage.getItem('theme'); if(s) root.setAttribute('data-theme',s);}catch(e){}
-  btn.addEventListener('click',function(){
-    var dark=root.getAttribute('data-theme')==='dark';
-    var next=dark?'light':'dark'; root.setAttribute('data-theme',next);
-    try{localStorage.setItem('theme',next);}catch(e){}
-  });
-
   window.addEventListener('load',function(){
     if(!window.katex) return;
     document.querySelectorAll('.tex').forEach(function(el){
