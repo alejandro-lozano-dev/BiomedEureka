@@ -487,6 +487,15 @@ section[id],#top{scroll-margin-top:58px}
 .video-fig{max-width:900px;margin:14px auto 4px}
 .video-card{background:var(--fig);border:1px solid var(--line);border-radius:10px;padding:4px;box-shadow:var(--shadow)}
 .video-card video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:7px;background:#0b1020}
+.res-split{align-items:stretch}
+.res-split>div:last-child{display:flex}
+.callout.note-fill{flex:1;margin:0;display:flex;flex-direction:column;justify-content:center;padding:20px 24px;font-size:17px}
+.callout.note-fill .hn{font-size:52px}
+#results,#literature,#candidates,#limits{padding-top:44px}
+#results h2,#literature h2{margin-bottom:14px}
+#results .chart-controls{margin-bottom:14px}
+#results .split,#literature .split{gap:32px}
+#candidates .cv-top{margin-bottom:14px}
 </style>
 </head>
 <body>
@@ -734,12 +743,10 @@ section[id],#top{scroll-margin-top:58px}
         <button aria-pressed="false" data-v="cprog">Cohorts with a hit</button>
       </div>
     </div>
-    <div class="split mid">
+    <div class="split mid res-split">
       <div class="chart" id="chart" aria-live="polite"></div>
       <div>
-        <div class="callout big" id="chartNote"></div>
-        <p class="sec-text">BiomedEureka 27B (Qwen3.8-27B post-trained with RL) outperformed all five baselines, including GPT-6.2 Astra, across 50 attempts per cohort. RL nearly <b>tripled hit rates</b> and increased unique hypotheses 5× (292 → 1,469), with gains sustained across <b>14 unseen cohorts</b> evaluated on held-out patients.</p>
-        <p class="sec-note">A <b>prognostic hit</b> has an adjusted <i>p</i> &lt; 0.05 and HR ≤ 0.67 or ≥ 1.5. A <b>predictive hit</b> also differs significantly under an alternative treatment.</p>
+        <div class="callout big note-fill" id="chartNote"></div>
       </div>
     </div>
   </div>
@@ -941,7 +948,7 @@ btns.forEach(function(x,j){x.setAttribute('aria-selected',j===i?'true':'false');
     var head;
     if(best===0) head='<div class="hn">Only BiomedEureka</div><div class="cn-sub">found any '+(st.met==='pred'?'predictive hits':'hits')+' here. Every other model scored 0.</div>';
     else { var r=be/best, NOUN={prog:'prognostic hit rate',pred:'predictive hit rate',cprog:'share of cohorts with a hit'}[st.met];
-      head='<div class="hn">'+(r>=1.95?r.toFixed(1)+'×':'+'+Math.round((r-1)*100)+'%')+'</div><div class="cn-sub">'+(r>=1.95?'the '+NOUN+' of ':'higher '+NOUN+' than ')+nm+', the best other model</div>'; }
+      head='<div class="hn">'+(r>=1.95?r.toFixed(1)+'×':'+'+Math.round((r-1)*100)+'%')+'</div><div class="cn-sub">'+(r>=1.95?'the '+NOUN+' of ':'higher '+NOUN+' than ')+nm+'</div>'; }
     var cmp='<div class="cn-cmp"><span class="me"><b>'+fmt(be,st.met)+'</b>BiomedEureka</span>'+(best===0?'':'<span><b>'+fmt(best,st.met)+'</b>'+nm+'</span>')+'</div>';
     note.innerHTML=head+cmp+'<p class="cn-def">'+DEF[st.met]+' <span>'+where+'.</span></p>';
   }
