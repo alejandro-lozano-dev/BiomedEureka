@@ -24,15 +24,6 @@
   --mono:"JetBrains Mono",ui-monospace,monospace;
   color-scheme:light;
 }
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0f1218; --surface:#161a22; --ink:#e8ebf0; --ink-2:#c3c9d3; --muted:#8a93a1;
-    --line:#262c37; --accent:#6ea0ff; --accent-ink:#a9c4ff; --accent-soft:#17213a;
-    --warm:#e3a06a; --warm-soft:#2a1f16; --good:#4ade80; --code:#1d222c;
-    --fig:#ffffff; --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
-    color-scheme:dark;
-  }
-}
 :root[data-theme="dark"]{
   --bg:#0f1218; --surface:#161a22; --ink:#e8ebf0; --ink-2:#c3c9d3; --muted:#8a93a1;
   --line:#262c37; --accent:#6ea0ff; --accent-ink:#a9c4ff; --accent-soft:#17213a;
@@ -342,7 +333,6 @@ table.mini td:not(:first-child),table.mini th:not(:first-child){text-align:right
 .js .in .funnel div::before{width:calc(var(--w) * .6)}
 .funnel div:nth-child(2)::before{transition-delay:.15s}.funnel div:nth-child(3)::before{transition-delay:.3s}
 
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cv-fig{background:var(--surface)}:root:not([data-theme="light"]) .cv-fig img{filter:invert(.91) hue-rotate(180deg) saturate(1.3)}}
 :root[data-theme="dark"] .cv-fig{background:var(--surface)}
 :root[data-theme="dark"] .cv-fig img{filter:invert(.91) hue-rotate(180deg) saturate(1.3)}
 .cv-card{transition:box-shadow .3s}
@@ -823,7 +813,7 @@ section[id],#top{scroll-margin-top:58px}
   var root=document.documentElement, btn=document.getElementById('theme');
   try{var s=localStorage.getItem('theme'); if(s) root.setAttribute('data-theme',s);}catch(e){}
   btn.addEventListener('click',function(){
-    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    var dark=root.getAttribute('data-theme')==='dark';
     var next=dark?'light':'dark'; root.setAttribute('data-theme',next);
     try{localStorage.setItem('theme',next);}catch(e){}
   });
