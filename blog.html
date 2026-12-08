@@ -70,6 +70,7 @@ article strong{font-weight:600}
 .btn{font-family:var(--sans);font-size:14.5px;font-weight:600;display:inline-flex;align-items:center;gap:6px;padding:6px 14px;border-radius:999px;text-decoration:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
 .btn.primary{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .btn svg{width:16px;height:16px}
+button.btn{cursor:pointer;font:inherit;font-family:var(--sans);font-size:14.5px;font-weight:600}
 
 figure{margin:28px 0}
 .figcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px;box-shadow:var(--shadow);overflow-x:auto}
@@ -207,9 +208,9 @@ footer{margin-top:28px;border-top:1px solid var(--line);padding:10px 0 14px;font
   <h3>Affiliations</h3>
   <p><sup>1</sup>Microsoft Research · <sup>2</sup>Stanford University · <sup>3</sup>Heidelberg University · <sup>4</sup>Providence Genomics · <sup>5</sup>Earle A. Chiles Research Institute, Providence Cancer Institute · <sup>6</sup>Recursion</p>
   <div class="logos" aria-label="Participating institutions">
-    <img src="assets/logos/stanford.svg" alt="Stanford University">
     <img src="assets/logos/microsoft.svg" alt="Microsoft" class="ms">
     <img src="assets/logos/providence.svg" alt="Providence">
+    <img src="assets/logos/stanford.svg" alt="Stanford University">
   </div>
   <p style="margin-top:6px;font-size:13px;color:var(--muted)">* Equal contribution · ‡ Corresponding authors</p>
   <div class="buttons">
@@ -217,7 +218,17 @@ footer{margin-top:28px;border-top:1px solid var(--line);padding:10px 0 14px;font
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-9 9 9"/><path d="M5 10v10h14V10"/></svg>Project page</a>
     <a class="btn" href="https://arxiv.org/abs/2612.10515">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>arXiv</a>
+    <button class="btn" id="citeBtn" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21c3 0 7-1 7-8V5H3v8h4"/><path d="M14 21c3 0 7-1 7-8V5h-7v8h4"/></svg><span>Cite</span></button>
   </div>
+  <pre id="bibtex" hidden>@article{lozano2026biomedeureka,
+  title   = {BiomedEureka: Turning Real-World Patient Journeys into a Self-Improving Biomedical Discovery Engine},
+  author  = {Lozano, Alejandro and Valanarasu, Jeya Maria Jose and Argaw, Peniel and Ossowski, Timothy and Wong, Cliff and
+             Usuyama, Naoto and Rokuss, Maximilian and D'Cunha, Ryan and Nishii, Akira and Piening, Brian and Naumann, Tristan and
+             Yeung-Levy, Serena and Bifulco, Carlo and Poon, Hoifung},
+  journal = {arXiv preprint arXiv:2612.10515},
+  year    = {2026}
+}</pre>
 </section>
 </main>
 
@@ -297,6 +308,17 @@ footer{margin-top:28px;border-top:1px solid var(--line);padding:10px 0 14px;font
     var h=a.getAttribute('href');
     if(h&&h.charAt(0)!=='#'){e.preventDefault();setTimeout(function(){location.href=h;},450);}
   });
+})();
+</script>
+<script>
+(function(){
+  var b=document.getElementById('citeBtn'); if(!b) return;
+  var lab=b.querySelector('span'), txt=document.getElementById('bibtex').textContent, t=null;
+  function done(ok){lab.textContent=ok?'BibTeX copied':'Copy failed';clearTimeout(t);t=setTimeout(function(){lab.textContent='Cite';},1800);}
+  b.addEventListener('click',function(){
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){done(true);},fallback);}else fallback();
+  });
+  function fallback(){try{var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();var ok=document.execCommand('copy');document.body.removeChild(ta);done(ok);}catch(e){done(false);}}
 })();
 </script>
 </body>

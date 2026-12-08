@@ -125,6 +125,7 @@ details p{margin:6px 0 2px;color:var(--muted);line-height:1.6}
 
 pre.bib{font-family:var(--mono);font-size:13px;line-height:1.6;background:var(--code);border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto;margin:0;color:var(--ink-2)}
 .bibwrap{position:relative}
+#cite pre.bib{padding:16px 96px 16px 20px;font-size:13.5px}
 .copy{position:absolute;top:10px;right:10px;font-family:var(--sans);font-size:12.5px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer}
 
 footer{margin-top:18px;border-top:1px solid var(--line);padding:10px 0 14px;font-family:var(--sans);font-size:13.5px;color:var(--muted);text-align:center}
@@ -491,7 +492,6 @@ section[id],#top{scroll-margin-top:58px}
 .res-split>div:last-child{display:flex}
 .callout.note-fill{flex:1;margin:0;display:flex;flex-direction:column;justify-content:center;padding:20px 24px;font-size:17px}
 .callout.note-fill .hn{font-size:52px}
-#results,#literature,#candidates,#limits{padding-top:44px}
 #results h2,#literature h2{margin-bottom:14px}
 #results .chart-controls{margin-bottom:14px}
 #results .split,#literature .split{gap:32px}
@@ -500,6 +500,22 @@ section[id],#top{scroll-margin-top:58px}
 .logo-bot .wk{transform-box:fill-box;transform-origin:center}
 .logo-bot.wink .wk{animation:logowk .55s ease-in-out}
 @keyframes logowk{0%,100%{transform:none}35%,60%{transform:scaleY(.12)}}
+/* breathing room */
+header.hero{padding-top:28px}
+h1{margin:6px 0 14px}
+.authors{line-height:1.75}
+.affils{margin-top:8px}
+.notes{margin-top:6px}
+.buttons{margin-top:18px}
+.tfig-wrap{margin-top:22px!important}
+.tldr{margin:22px 0 0;padding:12px 18px}
+.video-fig{margin:30px auto 6px}
+main section{padding-top:52px}
+main section h2{margin-bottom:16px}
+.abs-p p{margin-bottom:1em}
+.lead-in{margin-bottom:16px}
+#cite{padding-bottom:20px}
+footer{margin-top:36px}
 </style>
 </head>
 <body>
@@ -511,7 +527,7 @@ section[id],#top{scroll-margin-top:58px}
       <a href="#abstract">Abstract</a>
       <a href="#method">How it works</a>
       <a href="#results">Results</a>
-      <a href="#candidates">Candidate Biomarkers</a>
+      <a href="#candidates">Candidate biomarkers</a>
       <a href="#limits">Conclusion</a>
       <a href="blog.html">Blog</a>
     </div>
@@ -639,7 +655,7 @@ section[id],#top{scroll-margin-top:58px}
 <main>
 <div class="wrap">
   <div class="tldr">
-    <p><b>TL;DR:</b> BiomedEureka transforms multimodal patient data into reinforcement learning environments, using survival analysis as verifiable rewards to guide LLMs through vast biomedical hypothesis spaces. Across 36,000+ patients, it discovers 2× more statistically supported associations than frontier models, 82% with no prior supporting evidence.</p>
+    <p><b>TL;DR:</b> BiomedEureka transforms multimodal patient data into reinforcement learning environments, using survival analysis as verifiable rewards to guide LLMs through vast biomedical hypothesis spaces. Across 36,000+ patients, it discovers 2× more statistically supported associations than frontier models.</p>
   </div>
   <figure class="video-fig">
     <div class="video-card">
@@ -733,7 +749,7 @@ section[id],#top{scroll-margin-top:58px}
 
 <section id="results">
   <div class="wrap">
-    <h2><span class="num">02</span>More than twice the discoveries of Frontier Models</h2>
+    <h2><span class="num">02</span>More than twice the discovery rate of frontier models</h2>
     <div class="chart-controls">
       <div class="seg" id="setSeg" role="group" aria-label="Setting">
         <button aria-pressed="true" data-v="tt">Training cohorts</button>
@@ -756,7 +772,7 @@ section[id],#top{scroll-margin-top:58px}
 
 <section id="literature">
   <div class="wrap">
-    <h2><span class="num">03</span>Validating Discoveries Against Existing Evidence</h2>
+    <h2><span class="num">03</span>Validating discoveries against existing evidence</h2>
     <div class="split mid">
       <div class="waffle-card"><div class="waffle" role="img" aria-label="107 associations: 88 no prior evidence, 9 rediscoveries, 7 mixed evidence, 3 contradicted"><i class="w1" style="--d:0ms"></i><i class="w1" style="--d:9ms"></i><i class="w1" style="--d:18ms"></i><i class="w1" style="--d:27ms"></i><i class="w1" style="--d:36ms"></i><i class="w1" style="--d:45ms"></i><i class="w1" style="--d:54ms"></i><i class="w1" style="--d:63ms"></i><i class="w1" style="--d:72ms"></i><i class="w1" style="--d:81ms"></i><i class="w1" style="--d:90ms"></i><i class="w1" style="--d:99ms"></i><i class="w1" style="--d:108ms"></i><i class="w1" style="--d:117ms"></i><i class="w1" style="--d:126ms"></i><i class="w1" style="--d:135ms"></i><i class="w1" style="--d:144ms"></i><i class="w1" style="--d:153ms"></i><i class="w1" style="--d:162ms"></i><i class="w1" style="--d:171ms"></i><i class="w1" style="--d:180ms"></i><i class="w1" style="--d:189ms"></i><i class="w1" style="--d:198ms"></i><i class="w1" style="--d:207ms"></i><i class="w1" style="--d:216ms"></i><i class="w1" style="--d:225ms"></i><i class="w1" style="--d:234ms"></i><i class="w1" style="--d:243ms"></i><i class="w1" style="--d:252ms"></i><i class="w1" style="--d:261ms"></i><i class="w1" style="--d:270ms"></i><i class="w1" style="--d:279ms"></i><i class="w1" style="--d:288ms"></i><i class="w1" style="--d:297ms"></i><i class="w1" style="--d:306ms"></i><i class="w1" style="--d:315ms"></i><i class="w1" style="--d:324ms"></i><i class="w1" style="--d:333ms"></i><i class="w1" style="--d:342ms"></i><i class="w1" style="--d:351ms"></i><i class="w1" style="--d:360ms"></i><i class="w1" style="--d:369ms"></i><i class="w1" style="--d:378ms"></i><i class="w1" style="--d:387ms"></i><i class="w1" style="--d:396ms"></i><i class="w1" style="--d:405ms"></i><i class="w1" style="--d:414ms"></i><i class="w1" style="--d:423ms"></i><i class="w1" style="--d:432ms"></i><i class="w1" style="--d:441ms"></i><i class="w1" style="--d:450ms"></i><i class="w1" style="--d:459ms"></i><i class="w1" style="--d:468ms"></i><i class="w1" style="--d:477ms"></i><i class="w1" style="--d:486ms"></i><i class="w1" style="--d:495ms"></i><i class="w1" style="--d:504ms"></i><i class="w1" style="--d:513ms"></i><i class="w1" style="--d:522ms"></i><i class="w1" style="--d:531ms"></i><i class="w1" style="--d:540ms"></i><i class="w1" style="--d:549ms"></i><i class="w1" style="--d:558ms"></i><i class="w1" style="--d:567ms"></i><i class="w1" style="--d:576ms"></i><i class="w1" style="--d:585ms"></i><i class="w1" style="--d:594ms"></i><i class="w1" style="--d:603ms"></i><i class="w1" style="--d:612ms"></i><i class="w1" style="--d:621ms"></i><i class="w1" style="--d:630ms"></i><i class="w1" style="--d:639ms"></i><i class="w1" style="--d:648ms"></i><i class="w1" style="--d:657ms"></i><i class="w1" style="--d:666ms"></i><i class="w1" style="--d:675ms"></i><i class="w1" style="--d:684ms"></i><i class="w1" style="--d:693ms"></i><i class="w1" style="--d:702ms"></i><i class="w1" style="--d:711ms"></i><i class="w1" style="--d:720ms"></i><i class="w1" style="--d:729ms"></i><i class="w1" style="--d:738ms"></i><i class="w1" style="--d:747ms"></i><i class="w1" style="--d:756ms"></i><i class="w1" style="--d:765ms"></i><i class="w1" style="--d:774ms"></i><i class="w1" style="--d:783ms"></i><i class="w2" style="--d:792ms"></i><i class="w2" style="--d:801ms"></i><i class="w2" style="--d:810ms"></i><i class="w2" style="--d:819ms"></i><i class="w2" style="--d:828ms"></i><i class="w2" style="--d:837ms"></i><i class="w2" style="--d:846ms"></i><i class="w2" style="--d:855ms"></i><i class="w2" style="--d:864ms"></i><i class="w3" style="--d:873ms"></i><i class="w3" style="--d:882ms"></i><i class="w3" style="--d:891ms"></i><i class="w3" style="--d:900ms"></i><i class="w3" style="--d:909ms"></i><i class="w3" style="--d:918ms"></i><i class="w3" style="--d:927ms"></i><i class="w4" style="--d:936ms"></i><i class="w4" style="--d:945ms"></i><i class="w4" style="--d:954ms"></i></div>
         <ul class="wl"><li><i class="w1"></i>No prior evidence<b>88</b></li><li><i class="w2"></i>Rediscovery<b>9</b></li><li><i class="w3"></i>Mixed evidence<b>7</b></li><li><i class="w4"></i>Contradicted<b>3</b></li></ul></div>
@@ -796,12 +812,9 @@ section[id],#top{scroll-margin-top:58px}
     <div class="bibwrap">
       <button class="copy" id="copy">Copy</button>
 <pre class="bib" id="bib">@article{lozano2026biomedeureka,
-  title   = {BiomedEureka: Turning Real-World Patient Journeys into a
-             Self-Improving Biomedical Discovery Engine},
-  author  = {Lozano, Alejandro and Valanarasu, Jeya Maria Jose and
-             Argaw, Peniel and Ossowski, Timothy and Wong, Cliff and
-             Usuyama, Naoto and Rokuss, Maximilian and D'Cunha, Ryan and
-             Nishii, Akira and Piening, Brian and Naumann, Tristan and
+  title   = {BiomedEureka: Turning Real-World Patient Journeys into a Self-Improving Biomedical Discovery Engine},
+  author  = {Lozano, Alejandro and Valanarasu, Jeya Maria Jose and Argaw, Peniel and Ossowski, Timothy and Wong, Cliff and
+             Usuyama, Naoto and Rokuss, Maximilian and D'Cunha, Ryan and Nishii, Akira and Piening, Brian and Naumann, Tristan and
              Yeung-Levy, Serena and Bifulco, Carlo and Poon, Hoifung},
   journal = {arXiv preprint arXiv:2612.10515},
   year    = {2026}
